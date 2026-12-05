@@ -13,7 +13,7 @@ Beranda | Produk | Berita Desa | Struktur Organisasi | Kontak
 
 - Header berisi logo komunitas + nama desa + baris kecil "Disponsori oleh Ikatan Persaudaraan 555" + menu. Menu aktif ditandai jelas.
 - Tab di atas (desktop) dan menempel di bagian atas saat halaman digulir (*sticky*). Di mobile navigasi memakai bottom nav (`MobileNav`) dan footer hanya tampil di desktop (sudah diputuskan).
-- Footer: hanya tampil di desktop (`md:` ke atas); di mobile navigasi memakai bottom nav dan footer tidak ditampilkan. Isinya panel merah gelap ramping bercorak batik (`batik-panel-dark`) dengan logo kecil: hak cipta (tahun + nama desa), baris sponsor "Disponsori oleh Ikatan Persaudaraan 555", catatan "Website ini bukan situs resmi pemerintah desa", dan bila `siteConfig.credit` terisi, satu baris kredit desain. Tanpa tautan menu, tanpa tombol WhatsApp, tanpa alamat.
+- Footer: hanya tampil di desktop (`md:` ke atas); di mobile navigasi memakai bottom nav dan footer tidak ditampilkan. Isinya panel merah gelap ramping bercorak batik (`batik-panel-dark`): hak cipta (tahun + nama desa), baris sponsor "Disponsori oleh Ikatan Persaudaraan 555", catatan "Website ini bukan situs resmi pemerintah desa", dan bila `siteConfig.credit` terisi, satu baris kredit desain. Tanpa logo, tautan menu, tombol WhatsApp, atau alamat.
 - Kerangka semua halaman publik dihasilkan statis dan berpindah instan; daftar produk dan berita dimuat di browser.
 - Semua bagian memakai kelas `site-container` (lebar maksimal 1280px, 1440px mulai lg, 1760px mulai 2xl).
 - Band judul halaman dalam berukuran ramping (*compact*).

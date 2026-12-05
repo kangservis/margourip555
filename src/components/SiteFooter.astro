@@ -8,14 +8,9 @@ const year = new Date().getFullYear();
 <footer class="hidden md:block">
 	<div class="batik-panel batik-panel-dark batik-panel-slim">
 		<div class="site-container py-6 text-center">
-			<div class="flex items-center justify-center gap-4">
-				<img src="/logo-96.webp" alt="" width="40" height="40" class="size-10 shrink-0" loading="lazy" decoding="async" />
-				<div class="text-center">
-					<p class="text-sm text-white">© {year} {siteConfig.name}. {siteConfig.sponsor.label} {siteConfig.sponsor.nama}. Hak Cipta Dilindungi Undang-Undang.</p>
-					<p class="mt-1 text-sm text-white">{siteConfig.sponsor.catatan}</p>
-					{siteConfig.credit && <p class="mt-1 text-sm text-gold-soft">{siteConfig.credit}</p>}
-				</div>
-			</div>
+			<p class="text-sm text-white">© {year} {siteConfig.name}. {siteConfig.sponsor.label} {siteConfig.sponsor.nama}. Hak Cipta Dilindungi Undang-Undang.</p>
+			<p class="mt-1 text-sm text-white">{siteConfig.sponsor.catatan}</p>
+			{siteConfig.credit && <p class="mt-1 text-sm text-gold-soft">{siteConfig.credit}</p>}
 		</div>
 	</div>
 </footer>

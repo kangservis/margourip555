@@ -26,7 +26,7 @@ File ini melengkapi `.github/copilot-instructions.md`. Jika ada pertentangan, be
 | `ink` / `ink-muted` | `#1E293B` / `#475569` | teks utama / teks sekunder |
 | `line` | `#E7E2DA` | garis dan border |
 
-- Logo komunitas berupa lingkaran transparan: `public/logo-96.webp`, `logo-192.webp`, `logo-384.webp` (di halaman), `favicon.ico` dan `icon-192.png` (ikon), `apple-touch-icon.png`, dan `og-default.jpg` (pratinjau tautan). Dipakai di header, bagian komunitas, footer, halaman Kontak, dan admin; jangan diberi warna, bayangan, atau efek tambahan, dan selalu beri width/height.
+- Logo komunitas berupa lingkaran transparan: `public/logo-96.webp`, `logo-192.webp`, `logo-384.webp` (di halaman), `favicon.ico` dan `icon-192.png` (ikon), `apple-touch-icon.png`, dan `og-default.jpg` (pratinjau tautan). Dipakai di header, bagian komunitas, halaman Kontak, dan admin; jangan diberi warna, bayangan, atau efek tambahan, dan selalu beri width/height.
 - **Emas** TIDAK boleh dipakai untuk teks biasa di atas putih (kontras terlalu rendah), dan tidak untuk teks kecil di atas merah tua. Teks kecil di atas merah tua memakai putih.
 - **Tombol utama** (termasuk "Pesan via WhatsApp"): latar `primary`, teks putih, di atas latar terang. **Di atas latar merah**, tombol utama putih (teks `primary`) dipakai untuk aksi utama di hero, sedangkan pada band ajakan dan tombol sekunder hero dipakai gaya outline putih (`border-white/80 bg-white/10`, teks putih). Jangan menambah warna hijau.
 - Tidak ada warna baru kecuali status fungsional (berhasil/galat) secukupnya.
