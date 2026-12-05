@@ -9,8 +9,8 @@ export const siteConfig = {
 	email: '',
 	// Kredit desain opsional untuk footer, mis. 'Design by ...'. Kosong = baris kredit tidak ditampilkan.
 	credit: 'Design by. BINDOETT',
-	// Gambar pratinjau tautan (Open Graph), jalur dari folder public, mis. '/og-default.jpg' (disarankan 1200x630, ringan). Kosong = tag og:image tidak dipasang.
-	ogImage: '',
+	// Gambar pratinjau tautan (Open Graph) 1200x630 di public/ (logo komunitas).
+	ogImage: '/og-default.jpg',
 	// Sponsor (organisasi di balik website ini). Satu sumber untuk header, footer, bagian komunitas di Beranda, dan halaman admin.
 	sponsor: {
 		nama: 'Ikatan Persaudaraan 555',

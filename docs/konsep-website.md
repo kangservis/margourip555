@@ -11,9 +11,9 @@ Dokumen acuan untuk agent. Berisi rincian halaman dan model konten. Aturan kerja
 
 Beranda | Produk | Berita Desa | Struktur Organisasi | Kontak
 
-- Header berisi nama desa dan baris kecil "Disponsori oleh Ikatan Persaudaraan 555" + menu. Menu aktif ditandai jelas.
+- Header berisi logo komunitas + nama desa + baris kecil "Disponsori oleh Ikatan Persaudaraan 555" + menu. Menu aktif ditandai jelas.
 - Tab di atas (desktop) dan menempel di bagian atas saat halaman digulir (*sticky*). Di mobile navigasi memakai bottom nav (`MobileNav`) dan footer hanya tampil di desktop (sudah diputuskan).
-- Footer: hanya tampil di desktop (`md:` ke atas); di mobile navigasi memakai bottom nav dan footer tidak ditampilkan. Isinya panel merah gelap ramping bercorak batik (`batik-panel-dark`): hak cipta (tahun + nama desa), baris sponsor "Disponsori oleh Ikatan Persaudaraan 555", catatan "Website ini bukan situs resmi pemerintah desa", dan bila `siteConfig.credit` terisi, satu baris kredit desain. Tanpa tautan menu, tanpa tombol WhatsApp, tanpa alamat.
+- Footer: hanya tampil di desktop (`md:` ke atas); di mobile navigasi memakai bottom nav dan footer tidak ditampilkan. Isinya panel merah gelap ramping bercorak batik (`batik-panel-dark`) dengan logo kecil: hak cipta (tahun + nama desa), baris sponsor "Disponsori oleh Ikatan Persaudaraan 555", catatan "Website ini bukan situs resmi pemerintah desa", dan bila `siteConfig.credit` terisi, satu baris kredit desain. Tanpa tautan menu, tanpa tombol WhatsApp, tanpa alamat.
 - Kerangka semua halaman publik dihasilkan statis dan berpindah instan; daftar produk dan berita dimuat di browser.
 - Semua bagian memakai kelas `site-container` (lebar maksimal 1280px, 1440px mulai lg, 1760px mulai 2xl).
 - Band judul halaman dalam berukuran ramping (*compact*).
@@ -28,7 +28,7 @@ Urutan bagian, dari atas ke bawah:
 2. **Tentang desa:** judul di sisi kiri dan isi dalam kartu bergaya kertas di sisi kanan (desktop), dengan tautan ke Struktur Organisasi atau Kontak. Isi dari saya, jangan dikarang.
 3. **Produk unggulan:** 1 kartu produk bertanda "unggulan" (yang pertama menurut urutan) bersama blok judul bergaya etalase (dua kolom di desktop, selang-seling dengan bagian Berita), tombol "Lihat semua produk".
 4. **Berita terbaru:** 1 berita terbaru dengan tata letak dua kolom yang dicerminkan, tombol "Lihat semua berita". Tombol CTA "Hubungi via WhatsApp" pada bagian "Mari terhubung" disejajarkan secara vertikal di desktop dengan tombol ini melalui grid dua kolom.
-5. **Komunitas sponsor:** pengantar, Visi dalam kartu merah bercorak batik, Misi dalam kartu bergaya kertas bernomor 1-5, dan slogan; ditempatkan setelah Berita terbaru dan sebelum ajakan bertindak.
+5. **Komunitas sponsor:** logo komunitas di sisi judul, pengantar, Visi dalam kartu merah bercorak batik, Misi dalam kartu bergaya kertas bernomor 1-5, dan slogan; ditempatkan setelah Berita terbaru dan sebelum ajakan bertindak.
 6. **Ajakan bertindak:** ajakan menghubungi admin via WhatsApp (untuk pembelian, kerja sama, atau ekspor).
 7. **Lokasi singkat:** nama desa yang ditonjolkan dan tautan ke Google Maps; jangan tampilkan placeholder alamat.
 
@@ -139,6 +139,7 @@ namaDesa, tagline, alamat, jamPelayanan, nomorWhatsApp (angka internasional tanp
 ## SEO dasar
 
 - Judul dan deskripsi unik per halaman, `lang="id"`, canonical dan Open Graph (nama situs, url, gambar bila `siteConfig.ogImage` diisi), `sitemap.xml` dan `robots.txt` dibuat dari kode (alamat dari `site` di astro.config.mjs), halaman 404 dengan `noindex`, data terstruktur situs web (sponsor = organisasi) hanya di Beranda, dan halaman admin `noindex`. Alamat khusus per produk/berita belum ada (detail berupa popup).
+- Favicon dan ikon situs memakai logo komunitas; gambar pratinjau tautan memakai `/og-default.jpg` (1200x630).
 - Judul dan alt gambar memakai kata kunci alami (nama produk + nama desa).
 
 ## Urutan pengerjaan yang disarankan (bahas dulu sebelum mulai)

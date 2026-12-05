@@ -42,10 +42,14 @@ const jsonLdTeks = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : ''
     {kanonik && <link rel="canonical" href={kanonik} />}
     {kanonik && <meta property="og:url" content={kanonik} />}
     {gambarOg && <meta property="og:image" content={gambarOg} />}
+    {gambarOg && !image && <meta property="og:image:width" content="1200" />}
+    {gambarOg && !image && <meta property="og:image:height" content="630" />}
+    {gambarOg && <meta property="og:image:alt" content={`Logo ${siteConfig.sponsor.nama}`} />}
     {noindex && <meta name="robots" content="noindex, follow" />}
     {jsonLdTeks && <script type="application/ld+json" is:inline set:html={jsonLdTeks} />}
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   </head>
   <body class="min-h-screen bg-white font-sans text-ink antialiased">
     <a class="skip-link" href="#main-content"> Lewati ke konten </a>

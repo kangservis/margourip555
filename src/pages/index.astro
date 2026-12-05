@@ -18,7 +18,7 @@ const jsonLd = {
   url: Astro.site?.href,
   inLanguage: "id",
   description: siteConfig.description,
-  sponsor: { "@type": "Organization", name: siteConfig.sponsor.nama },
+  sponsor: { "@type": "Organization", name: siteConfig.sponsor.nama, logo: Astro.site ? new URL('/icon-192.png', Astro.site).href : undefined },
 };
 ---
 

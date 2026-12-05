@@ -14,8 +14,9 @@ import { siteConfig } from '../config/site.js';
 		<title>{`Admin - ${siteConfig.name}`}</title>
 		<Font cssVariable="--font-playfair-display" preload={[{ subset: 'latin', weight: 700, style: 'normal' }]} />
 		<Font cssVariable="--font-plus-jakarta-sans" preload={[{ subset: 'latin', weight: 400, style: 'normal' }]} />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
+		<link rel="icon" href="/favicon.ico" sizes="48x48" />
+		<link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 	</head>
 	<body class="min-h-screen bg-surface font-sans text-ink antialiased">
 		<p data-view="memuat" class="px-5 py-20 text-center text-base text-ink-muted">Memuat...</p>
@@ -24,6 +25,7 @@ import { siteConfig } from '../config/site.js';
 			<div class="flex min-h-svh items-center justify-center px-5 py-10 sm:px-8">
 				<div class="w-full max-w-4xl overflow-hidden rounded-2xl border border-gold bg-white md:grid md:min-h-[28rem] md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
 					<div class="batik-panel batik-panel-dark flex flex-col items-center justify-center px-6 py-10 text-center md:px-10 md:py-14">
+						<img src="/logo-192.webp" alt="Logo Ikatan Persaudaraan 555" width="112" height="112" class="mb-4 size-20 md:size-28" decoding="async" />
 						<p class="text-xs font-semibold uppercase tracking-wide text-white">Panel admin</p>
 						<h1 class="mt-3 text-3xl font-bold text-white md:text-4xl">{siteConfig.name}</h1>
 						<div class="ornament ornament-center" aria-hidden="true"></div>
@@ -53,10 +55,13 @@ import { siteConfig } from '../config/site.js';
 		<section data-view="dashboard" hidden>
 			<header class="border-b border-line bg-white">
 				<div class="site-container flex flex-wrap items-center justify-between gap-3 py-4">
-					<div class="min-w-0">
-						<p class="text-xs font-semibold uppercase tracking-wide text-primary">Panel admin</p>
-						<h1 class="font-serif text-xl font-bold text-ink">{siteConfig.name}</h1>
-						<p class="text-xs text-ink-muted">{siteConfig.sponsor.label} {siteConfig.sponsor.nama}</p>
+					<div class="flex min-w-0 items-center gap-3">
+						<img src="/logo-96.webp" alt="" width="48" height="48" class="size-12 shrink-0" decoding="async" />
+						<div class="min-w-0">
+							<p class="text-xs font-semibold uppercase tracking-wide text-primary">Panel admin</p>
+							<h1 class="font-serif text-xl font-bold text-ink">{siteConfig.name}</h1>
+							<p class="text-xs text-ink-muted">{siteConfig.sponsor.label} {siteConfig.sponsor.nama}</p>
+						</div>
 					</div>
 					<div class="flex flex-wrap items-center gap-2">
 						<span data-admin-email class="hidden max-w-[16rem] truncate text-sm text-ink-muted sm:inline"></span>
